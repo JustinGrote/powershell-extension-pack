@@ -1,4 +1,14 @@
 # Change Log
+## [v0.2.0]
+- Replaced Todo Tree with FanaticPythoner’s better-maintained Todo Tree, avoiding ripgrep errors.
+- Replaced Git Graph Libre with the faster, actively maintained Git Graph for Rust.
+- Removed Markdown extensions superseded by VS Code’s native functionality:
+Markdown Checkbox
+Markdown Mermaid
+GitHub Markdown Preview Styles
+Paste Image
+Markdown All in One
+- Replaced richie5um2 Sort JSON with Thinker Sort JSON for improved contextual-menu integration.
 
 ## [v0.0.9]
 
