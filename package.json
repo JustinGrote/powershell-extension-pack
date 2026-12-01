@@ -20,9 +20,6 @@
     "extensionPack": [
         "anseki.vscode-color",
         "bierner.color-info",
-        "bierner.markdown-checkbox",
-        "bierner.markdown-mermaid",
-        "bierner.markdown-preview-github-styles",
         "chouzz.vscode-better-align",
         "justin-grote.github-actions-enhanced",
         "EditorConfig.EditorConfig",
@@ -34,7 +31,6 @@
         "johnpapa.vscode-peacock",
         "justin-grote.crisp-logs",
         "louiswt.regexp-preview",
-        "mushan.vscode-paste-image",
         "britesnow.vscode-toggle-quotes",
         "ms-vscode-remote.remote-ssh-edit",
         "ms-vscode-remote.vscode-remote-extensionpack",
@@ -49,8 +45,7 @@
         "vscode-icons-team.vscode-icons",
         "vsls-contrib.codetour",
         "vsls-contrib.gistfs",
-        "vsls-contrib.gitdoc",
-        "yzhang.markdown-all-in-one"
+        "vsls-contrib.gitdoc"
     ],
     "icon": "images/logo.png",
     "author": {
